@@ -13,7 +13,7 @@ const projects = [
       "A responsive personal website built to showcase software projects, technical skills, and contact details.",
     tags: ["React", "Tailwind CSS", "Vite"],
     github: "https://github.com",
-    live: "#",
+    live: "https://my-portfolio-livid-delta-59.vercel.app",
   },
   {
     title: "Godot 2D Game Project",
